@@ -1,0 +1,5 @@
+package com.example.display_product_api
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
